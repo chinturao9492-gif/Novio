@@ -1,4 +1,4 @@
-const API="https://nuvio-api.chinturao9492.workers.dev.workers.dev", TK="nuvio_session_token", UK="nuvio_user";
+const API="https://nuvio-api.chinturao9492.workers.dev", TK="nuvio_session_token", UK="nuvio_user";
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const rs=n=>"₹"+Number(n||0).toLocaleString("en-IN");
