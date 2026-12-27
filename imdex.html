@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8fc">
+<title>Nuvio — Shop, Sell & Grow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="icon-btn menu-trigger" id="menuBtn" aria-label="Open menu">☰</button>
+    <a class="brand" href="#" data-page="Home"><span class="brand-symbol">N</span><span>nuvio</span></a>
+    <div class="mode-switch" role="group" aria-label="Choose mode">
+      <button class="mode active" data-mode="buyer">Buyer</button>
+      <button class="mode" data-mode="seller">Seller</button>
+    </div>
+    <button class="login-btn" id="loginBtn">Login</button><button class="icon-btn notification-btn" id="notificationBtn" aria-label="Notifications">♧<i></i></button>
+  </header>
+
+  <main id="mainContent">
+    <section class="page active" id="homePage">
+      <div class="hello-row">
+        <div><p class="eyebrow" id="modeEyebrow">BUYER MODE</p><h1 id="helloTitle">Welcome 👋</h1><p class="muted" id="helloSub">Your shopping activity at a glance.</p></div>
+        <button class="avatar-btn" id="avatarBtn">N</button>
+      </div>
+
+      <section class="grow-banner">
+          <div class="grow-copy"><span class="banner-kicker">NUVIO FOR SELLERS</span><h2>Grow your business<br>with social selling.</h2><p>Sell online, reach more customers and manage your store in one place.</p><button class="white-btn" data-mode="seller">Start selling <span>→</span></button></div>
+          <div class="banner-art"><div class="art-circle">N</div><span class="float-card card-one">📦 Orders</span><span class="float-card card-two">₹ Sales</span><span class="float-card card-three">✦ Grow</span></div>
+        </section>
+<div class="section-title lower-title"><div><h2>Trending products</h2><p>Popular picks from Nuvio stores</p></div><button class="link-btn" data-page="Explore">View all →</button></div>
+      <div class="product-grid" id="homeProducts"></div>
+    </section>
+
+    <section class="page" id="explorePage">
+      <div class="explore-header">
+        <div><p class="eyebrow">DISCOVER SOMETHING NEW</p><h1>Explore stores & products</h1><p class="muted">Find products from growing independent sellers.</p></div>
+        
+      </div>
+      <div class="search-row"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products, stores and categories..."><button id="searchBtn">Search</button></div>
+      <div class="explore-banner"><div><span>DISCOVER • SHOP • SUPPORT LOCAL</span><h2>Good finds.<br>Great small businesses.</h2><p>Explore unique products from independent stores.</p><button data-page="Explore">Start shopping →</button></div><div class="explore-illustration"><span>🛍️</span><i>✦</i><b>NUVIO</b></div></div>
+      <div class="section-title"><div><h2>All categories</h2><p>Browse by what you need</p></div><button class="link-btn" id="allCategories">View all →</button></div>
+      <div class="category-grid" id="categoryGrid">
+        <button data-category="Mobiles"><span>📱</span>Mobiles</button><button data-category="Accessories"><span>🎧</span>Accessories</button><button data-category="Electronics"><span>💻</span>Electronics</button><button data-category="Home & Kitchen"><span>🏠</span>Home & Kitchen</button><button data-category="Fashion"><span>👕</span>Fashion</button><button data-category="Footwear"><span>👟</span>Footwear</button><button data-category="Bags"><span>👜</span>Bags</button><button data-category="Beauty"><span>🧴</span>Beauty</button><button data-category="Food & Beverages"><span>🥗</span>Food & Beverages</button><button data-category="Sports"><span>🏏</span>Sports</button><button data-category="Toys & Kids"><span>🧸</span>Toys & Kids</button><button data-category="Books"><span>📚</span>Books</button><button data-category="Health"><span>💚</span>Health</button><button data-category="Tools & Hardware"><span>🛠️</span>Tools & Hardware</button><button data-category="Car Accessories"><span>🚗</span>Car Accessories</button><button data-category="More"><span>＋</span>More</button>
+      </div>
+      <div class="section-title"><div><h2>Top stores</h2><p>Discover trusted Nuvio sellers</p></div></div>
+      <div class="store-grid" id="storeGrid"></div>
+      <div class="section-title"><div><h2>Popular right now</h2><p>Products people are exploring</p></div></div>
+      <div class="product-grid" id="exploreProducts"></div>
+    </section>
+
+    <section class="page" id="sellPage"><div id="sellBox"></div></section>
+<section class="page" id="ordersPage"><div class="page-heading"><p class="eyebrow">YOUR ACTIVITY</p><h1>Orders</h1></div><div id="ordersList"></div></section>
+<section class="page" id="profilePage"><div id="profileBox"></div></section>
+</main>
+
+  <nav class="bottom-nav">
+    <button class="bottom-item active" data-page="Home"><span>⌂</span><small>Home</small></button>
+    <button class="bottom-item" data-page="Explore"><span>⌕</span><small>Explore</small></button>
+    <button class="bottom-item sell-tab" data-page="Sell"><span>＋</span><small>Sell</small></button>
+    <button class="bottom-item" data-page="Orders"><span>▤</span><small>Orders</small></button>
+    <button class="bottom-item" data-page="Profile"><span>♙</span><small>Profile</small></button>
+  </nav>
+</div>
+
+<div class="drawer-scrim" id="drawerScrim"></div>
+<aside class="drawer" id="profileDrawer">
+  <div class="drawer-head"><div class="drawer-brand"><span class="brand-symbol">N</span><b>nuvio</b></div><button id="closeDrawer">×</button></div>
+  <div class="drawer-user"><div><b id="drawerName">Hello, Guest</b></div></div>
+  <div class="drawer-mode"><span>Switch mode</span><div><button class="mode active" data-mode="buyer">Buyer</button><button class="mode" data-mode="seller">Seller</button></div></div>
+  <p class="drawer-label">MY ACCOUNT</p>
+  <button class="drawer-link" data-page="Sell"><span>▣</span>My store <i>›</i></button>
+  <button class="drawer-link" data-page="Orders"><span>▤</span>My orders <i>›</i></button>
+  <button class="drawer-link" data-act="cart"><span>🛒</span>Shopping cart <i>›</i></button>
+  <button class="drawer-link" data-page="Profile"><span>♡</span>Profile & watchlist <i>›</i></button>
+  <p class="drawer-label">SUPPORT</p>
+  <button class="drawer-link" data-act="help"><span>?</span>Help center <i>›</i></button>
+  <button class="drawer-link logout-link" id="drawerLogout" data-act="logout"><span>↗</span>Log out</button>
+  <div class="drawer-footer">Nuvio · Built for independent businesses</div>
+</aside>
+<div class="sheet" id="sheet"><div class="sheet-card"><button class="sheet-x" data-act="close">×</button><div id="sheetBody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
