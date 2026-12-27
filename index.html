@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8fc">
+<title>Nuvio — Shop, Sell & Grow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="icon-btn menu-trigger" id="menuBtn" aria-label="Open menu">☰</button>
+    <a class="brand" href="#" data-page="Home"><span class="brand-symbol">N</span><span>nuvio</span></a>
+    <div class="mode-switch" role="group" aria-label="Choose mode">
+      <button class="mode active" data-mode="buyer">Buyer</button>
+      <button class="mode" data-mode="seller">Seller</button>
+    </div>
+    <button class="icon-btn notification-btn" id="notificationBtn" aria-label="Notifications">♧<i></i></button>
+  </header>
+
+  <main id="mainContent">
+    <section class="page active" id="homePage">
+      <div class="hello-row">
+        <div><p class="eyebrow" id="modeEyebrow">BUYER MODE</p><h1 id="helloTitle">Hello, Chintu 👋</h1><p class="muted" id="helloSub">Your shopping activity at a glance.</p></div>
+        <button class="avatar-btn" id="avatarBtn">CR</button>
+      </div>
+
+      <div class="buyer-view" id="buyerView">
+        <div class="stat-grid four">
+          <article class="stat-card"><span class="stat-label">Total orders</span><strong>24</strong><small>All your orders</small></article>
+          <article class="stat-card pending"><span class="stat-label">Pending orders</span><strong>05</strong><small>Awaiting updates</small></article>
+          <article class="stat-card success"><span class="stat-label">Successful orders</span><strong>16</strong><small>Completed</small></article>
+          <article class="stat-card cancelled"><span class="stat-label">Cancelled orders</span><strong>03</strong><small>Cancelled</small></article>
+        </div>
+
+        <div class="section-title"><div><h2>Seller & purchase overview</h2><p>Your selling and buying activity</p></div><button class="link-btn" data-page="Orders">View all →</button></div>
+        <div class="overview-grid">
+          <article class="overview-card seller-overview">
+            <div class="card-heading"><span class="round-icon purple-bg">↗</span><div><h3>Seller overview</h3><small>Your store performance</small></div><span class="mini-tag">SELLER</span></div>
+            <div class="metric-row"><div><strong>128</strong><span>Total products sold</span></div><div><strong>₹48,650</strong><span>Total sales amount</span></div></div>
+            <div class="metric-row"><div><strong>42</strong><span>Total seller orders</span></div><div><strong>08</strong><span>Pending seller orders</span></div></div>
+            <button class="outline-btn" data-mode="seller">Open seller dashboard →</button>
+          </article>
+          <article class="overview-card buyer-overview">
+            <div class="card-heading"><span class="round-icon blue-bg">▣</span><div><h3>Buyer statistics</h3><small>Your purchase summary</small></div><span class="mini-tag blue-tag">BUYER</span></div>
+            <div class="metric-row"><div><strong>86</strong><span>Total products bought</span></div><div><strong>₹12,450</strong><span>Total purchase amount</span></div></div>
+            <div class="metric-row"><div><strong>05</strong><span>Pending buyer orders</span></div><div><strong>19</strong><span>Delivered orders</span></div></div>
+            <button class="outline-btn" data-page="Orders">View purchase orders →</button>
+          </article>
+        </div>
+
+        <section class="grow-banner">
+          <div class="grow-copy"><span class="banner-kicker">NUVIO FOR SELLERS</span><h2>Grow your business<br>with social selling.</h2><p>Sell online, reach more customers and manage your store in one place.</p><button class="white-btn" data-mode="seller">Start selling <span>→</span></button></div>
+          <div class="banner-art"><div class="art-circle">N</div><span class="float-card card-one">📦 Orders</span><span class="float-card card-two">₹ Sales</span><span class="float-card card-three">✦ Grow</span></div>
+        </section>
+      </div>
+
+      <div class="seller-view hidden" id="sellerView">
+        <div class="seller-welcome"><div><span class="live-dot"></span> YOUR STORE IS READY TO GROW<h2>Seller dashboard</h2><p>Here’s how your store is performing.</p></div><button class="primary-btn" id="addProductTop">＋ Add product</button></div>
+        <div class="stat-grid seller-stats">
+          <article class="stat-card"><span class="stat-label">Total products sold</span><strong>128</strong><small>Across all orders</small></article>
+          <article class="stat-card sales"><span class="stat-label">Total sales amount</span><strong>₹48,650</strong><small>Gross sales</small></article>
+          <article class="stat-card success"><span class="stat-label">Total seller orders</span><strong>42</strong><small>All received orders</small></article>
+          <article class="stat-card pending"><span class="stat-label">Pending seller orders</span><strong>08</strong><small>Needs your attention</small></article>
+        </div>
+        <div class="seller-panels">
+          <article class="panel"><div class="section-title"><div><h2>Recent seller orders</h2><p>Latest customer purchases</p></div><button class="link-btn" data-page="Orders">View all →</button></div><div class="simple-list"><div><span class="list-avatar">AK</span><span><b>Ananya Kumar</b><small>#NV-1048 · Today</small></span><strong>₹1,499</strong><em class="pill paid">Paid</em></div><div><span class="list-avatar blue">RS</span><span><b>Rahul Sharma</b><small>#NV-1047 · Today</small></span><strong>₹799</strong><em class="pill wait">Pending</em></div><div><span class="list-avatar orange">PM</span><span><b>Priya Mehta</b><small>#NV-1046 · Yesterday</small></span><strong>₹2,299</strong><em class="pill paid">Paid</em></div></div></article>
+          <article class="panel quick-actions"><h2>Quick actions</h2><p>Manage your store faster.</p><button data-page="Products">＋ Add or manage products <span>→</span></button><button data-page="Orders">▤ Manage orders <span>→</span></button><button data-page="Profile">⚙ Store settings <span>→</span></button></article>
+        </div>
+      </div>
+
+      <div class="section-title lower-title"><div><h2>Trending products</h2><p>Popular picks from Nuvio stores</p></div><button class="link-btn" data-page="Explore">View all →</button></div>
+      <div class="product-grid" id="homeProducts"></div>
+    </section>
+
+    <section class="page" id="explorePage">
+      <div class="explore-header">
+        <div><p class="eyebrow">DISCOVER SOMETHING NEW</p><h1>Explore stores & products</h1><p class="muted">Find products from growing independent sellers.</p></div>
+        <button class="more-btn" id="exploreMore">•••</button>
+      </div>
+      <div class="search-row"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products, stores and categories..."><button id="searchBtn">Search</button></div>
+      <div class="explore-banner"><div><span>DISCOVER • SHOP • SUPPORT LOCAL</span><h2>Good finds.<br>Great small businesses.</h2><p>Explore unique products from independent stores.</p><button data-page="Explore">Start shopping →</button></div><div class="explore-illustration"><span>🛍️</span><i>✦</i><b>NUVIO</b></div></div>
+      <div class="section-title"><div><h2>All categories</h2><p>Browse by what you need</p></div><button class="link-btn" id="allCategories">View all →</button></div>
+      <div class="category-grid" id="categoryGrid">
+        <button data-category="Mobiles"><span>📱</span>Mobiles</button><button data-category="Accessories"><span>🎧</span>Accessories</button><button data-category="Electronics"><span>💻</span>Electronics</button><button data-category="Home & Kitchen"><span>🏠</span>Home & Kitchen</button><button data-category="Fashion"><span>👕</span>Fashion</button><button data-category="Footwear"><span>👟</span>Footwear</button><button data-category="Bags"><span>👜</span>Bags</button><button data-category="Beauty"><span>🧴</span>Beauty</button><button data-category="Food & Beverages"><span>🥗</span>Food & Beverages</button><button data-category="Sports"><span>🏏</span>Sports</button><button data-category="Toys & Kids"><span>🧸</span>Toys & Kids</button><button data-category="Books"><span>📚</span>Books</button><button data-category="Health"><span>💚</span>Health</button><button data-category="Tools & Hardware"><span>🛠️</span>Tools & Hardware</button><button data-category="Car Accessories"><span>🚗</span>Car Accessories</button><button data-category="More"><span>＋</span>More</button>
+      </div>
+      <div class="section-title"><div><h2>Top stores</h2><p>Discover trusted Nuvio sellers</p></div><button class="link-btn">View all →</button></div>
+      <div class="store-grid"><article class="store-card"><div class="store-cover fashion-cover">FASHION</div><div class="store-info"><span class="store-logo">FH</span><div><b>Fashion Hub</b><small>Clothing & accessories</small></div><button>Visit →</button></div></article><article class="store-card"><div class="store-cover mega-cover">MEGA MARKET</div><div class="store-info"><span class="store-logo green-logo">MM</span><div><b>Mega Market</b><small>Everyday essentials</small></div><button>Visit →</button></div></article><article class="store-card"><div class="store-cover fresh-cover">FRESH FOODS</div><div class="store-info"><span class="store-logo orange-logo">FF</span><div><b>Fresh Foods</b><small>Fresh & local</small></div><button>Visit →</button></div></article><article class="store-card"><div class="store-cover tech-cover">TECH WORLD</div><div class="store-info"><span class="store-logo blue-logo">TW</span><div><b>Tech World</b><small>Gadgets & electronics</small></div><button>Visit →</button></div></article></div>
+      <div class="section-title"><div><h2>Popular right now</h2><p>Products people are exploring</p></div><button class="link-btn">See more →</button></div>
+      <div class="product-grid" id="exploreProducts"></div>
+    </section>
+
+    <section class="page" id="sellPage">
+      <div class="sell-hero"><span class="eyebrow">SELL WITH NUVIO</span><h1>Turn your passion<br>into a business.</h1><p>Set up your store, list products and manage orders from one simple dashboard.</p><button class="primary-btn" data-mode="seller">Open seller mode →</button></div>
+      <div class="section-title"><div><h2>Tools to help you sell</h2><p>Everything you need to get started</p></div></div>
+      <div class="tools-grid"><article><span>▦</span><b>Your online store</b><p>Showcase your products with your own store.</p></article><article><span>📦</span><b>Order management</b><p>Track orders and update their status.</p></article><article><span>📊</span><b>Sales overview</b><p>Understand your sales and store performance.</p></article></div>
+    </section>
+
+    <section class="page" id="ordersPage">
+      <div class="page-heading"><p class="eyebrow">YOUR ACTIVITY</p><h1>Orders</h1><p class="muted">Keep track of your purchases and sales.</p></div>
+      <div class="order-tabs"><button class="selected">All orders</button><button>Pending</button><button>Completed</button><button>Cancelled</button></div>
+      <div class="panel order-placeholder"><div class="empty-symbol">▤</div><h2>Your orders will appear here</h2><p>This preview uses sample data. Real order history will be connected to the Nuvio backend later.</p></div>
+    </section>
+
+    <section class="page" id="profilePage">
+      <div class="page-heading"><p class="eyebrow">ACCOUNT</p><h1>Your profile</h1><p class="muted">Manage your account and preferences.</p></div>
+      <div class="profile-card"><span class="big-avatar">CR</span><div><h2>Chintu Rao</h2><p>@chinturao · creator@example.com</p><span class="pill active-pill">Free account</span></div><button class="outline-btn">Edit profile</button></div>
+      <div class="profile-options"><button>My store <span>→</span></button><button>My watchlist <span>→</span></button><button>Shopping cart <span>→</span></button><button>My earnings <span>→</span></button><button>Wallet & payments <span>→</span></button><button>Payment history <span>→</span></button><button>Help & support <span>→</span></button><button>Settings <span>→</span></button><button id="logoutAction">Log out <span>↗</span></button></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="bottom-item active" data-page="Home"><span>⌂</span><small>Home</small></button>
+    <button class="bottom-item" data-page="Explore"><span>⌕</span><small>Explore</small></button>
+    <button class="bottom-item sell-tab" data-page="Sell"><span>＋</span><small>Sell</small></button>
+    <button class="bottom-item" data-page="Orders"><span>▤</span><small>Orders</small></button>
+    <button class="bottom-item" data-page="Profile"><span>♙</span><small>Profile</small></button>
+  </nav>
+</div>
+
+<div class="drawer-scrim" id="drawerScrim"></div>
+<aside class="drawer" id="profileDrawer">
+  <div class="drawer-head"><div class="drawer-brand"><span class="brand-symbol">N</span><b>nuvio</b></div><button id="closeDrawer">×</button></div>
+  <div class="drawer-user"><span class="big-avatar">CR</span><div><b>Hello, Chintu Rao</b><small>@chinturao</small><button>Edit profile</button></div></div>
+  <div class="drawer-mode"><span>Switch mode</span><div><button class="mode active" data-mode="buyer">Buyer</button><button class="mode" data-mode="seller">Seller</button></div></div>
+  <p class="drawer-label">MY ACCOUNT</p>
+  <button class="drawer-link" data-page="Profile"><span>▣</span>My store <i>›</i></button>
+  <button class="drawer-link" data-page="Profile"><span>♡</span>My watchlist <i>›</i></button>
+  <button class="drawer-link" data-page="Profile"><span>🛒</span>Shopping cart <i>›</i></button>
+  <button class="drawer-link" data-page="Profile"><span>₹</span>My earnings <i>›</i></button>
+  <button class="drawer-link" data-page="Profile"><span>◉</span>Wallet & payments <i>›</i></button>
+  <button class="drawer-link" data-page="Orders"><span>◷</span>Payment history <i>›</i></button>
+  <p class="drawer-label">SUPPORT & PREFERENCES</p>
+  <button class="drawer-link"><span>?</span>Help & support <i>›</i></button>
+  <button class="drawer-link"><span>⚙</span>Settings <i>›</i></button>
+  <button class="drawer-link logout-link" id="drawerLogout"><span>↗</span>Log out</button>
+  <div class="drawer-footer">Nuvio · Built for independent businesses</div>
+</aside>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
