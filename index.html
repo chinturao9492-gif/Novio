@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Nuvio — Creator Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Nuvio home">
+        <span class="brand-mark">N</span><span>nuvio</span>
+      </a>
+      <div class="workspace">
+        <div class="avatar">C</div>
+        <div><strong>Creator workspace</strong><small>Free plan</small></div>
+        <span class="chevron">⌄</span>
+      </div>
+      <nav class="nav">
+        <p class="nav-label">WORKSPACE</p>
+        <button class="nav-item active" data-page="Overview"><span>⌂</span>Overview</button>
+        <button class="nav-item" data-page="Orders"><span>▤</span>Orders <i class="badge">4</i></button>
+        <button class="nav-item" data-page="Products"><span>◇</span>Products</button>
+        <button class="nav-item" data-page="Customers"><span>♙</span>Customers</button>
+        <button class="nav-item" data-page="Store"><span>▦</span>Online store</button>
+        <button class="nav-item" data-page="Link in bio"><span>↗</span>Link in bio</button>
+        <button class="nav-item" data-page="Digital products"><span>▧</span>Digital products</button>
+        <p class="nav-label second">GROW</p>
+        <button class="nav-item" data-page="Marketing"><span>✳</span>Marketing</button>
+        <button class="nav-item" data-page="Reports"><span>▥</span>Reports</button>
+        <button class="nav-item" data-page="Apps"><span>▦</span>Apps & integrations</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">?</div><div><strong>Need a hand?</strong><small>Visit the help center</small></div><span>↗</span></div>
+        <button class="nav-item" data-page="Settings"><span>⚙</span>Settings</button>
+        <div class="profile"><div class="avatar profile-avatar">CR</div><div><strong>Creator Rao</strong><small>creator@example.com</small></div><button class="profile-menu" id="logoutBtn" title="Log out">Log out ↗</button></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div class="top-actions">
+          <button class="icon-btn" title="Notifications">♧<b></b></button>
+          <button class="store-preview" id="previewBtn">View store ↗</button>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="welcome-row">
+          <div><p class="eyebrow" id="todayLabel">YOUR BUSINESS AT A GLANCE</p><h1 id="pageTitle">Good morning, Creator <span>✦</span></h1><p class="subtext" id="pageSubtitle">Here’s what’s happening with your business today.</p></div>
+          <button class="primary-btn" id="addProductBtn">＋ Add product</button>
+        </div>
+
+        <div id="overviewPage">
+          <div class="setup-banner">
+            <div class="setup-symbol">✦</div>
+            <div class="setup-copy"><strong>Your store is taking shape</strong><p>Complete these quick steps to get ready to sell online.</p><div class="progress"><span></span></div><small>2 of 4 steps completed</small></div>
+            <button class="text-btn" id="setupBtn">Continue setup →</button>
+            <button class="dismiss" aria-label="Dismiss" id="dismissBanner">×</button>
+          </div>
+
+          <div class="section-heading"><div><h2>Business overview</h2><p>Track your store performance at a glance.</p></div><button class="filter-btn">Last 30 days⌄</button></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Total sales</span><span class="stat-icon purple">₹</span></div><strong>₹24,580</strong><small class="positive">↗ 12.8% <em>vs. last month</em></small><div class="sparkline"><i style="height:25%"></i><i style="height:40%"></i><i style="height:32%"></i><i style="height:58%"></i><i style="height:48%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:90%"></i><i style="height:78%"></i><i style="height:100%"></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span>Orders</span><span class="stat-icon blue">▤</span></div><strong>128</strong><small class="positive">↗ 8.2% <em>vs. last month</em></small><div class="sparkline blue-line"><i style="height:35%"></i><i style="height:52%"></i><i style="height:42%"></i><i style="height:68%"></i><i style="height:56%"></i><i style="height:74%"></i><i style="height:60%"></i><i style="height:82%"></i><i style="height:70%"></i><i style="height:100%"></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span>Customers</span><span class="stat-icon orange">♙</span></div><strong>86</strong><small class="positive">↗ 5.4% <em>vs. last month</em></small><div class="sparkline orange-line"><i style="height:30%"></i><i style="height:45%"></i><i style="height:38%"></i><i style="height:52%"></i><i style="height:48%"></i><i style="height:68%"></i><i style="height:62%"></i><i style="height:78%"></i><i style="height:85%"></i><i style="height:100%"></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span>Conversion rate</span><span class="stat-icon green">◎</span></div><strong>3.6%</strong><small class="positive">↗ 0.6% <em>vs. last month</em></small><div class="sparkline green-line"><i style="height:48%"></i><i style="height:38%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:72%"></i><i style="height:65%"></i><i style="height:78%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:100%"></i></div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="panel sales-panel"><div class="panel-head"><div><h3>Sales overview</h3><p>Your revenue performance</p></div><button class="dots">•••</button></div><div class="chart-summary"><strong>₹24,580</strong><span class="positive">↗ 12.8%</span></div><div class="chart"><div class="y-labels"><span>₹8k</span><span>₹6k</span><span>₹4k</span><span>₹2k</span><span>₹0</span></div><div class="chart-area"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 700 190" preserveAspectRatio="none" role="img" aria-label="Sales trend chart"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7767f5" stop-opacity=".23"/><stop offset="1" stop-color="#7767f5" stop-opacity="0"/></linearGradient></defs><path d="M0 150 C35 145 45 120 80 130 S130 155 160 112 S210 125 240 92 S285 115 320 90 S365 110 400 70 S455 100 485 62 S530 80 560 50 S615 65 645 28 S680 40 700 16 L700 190 L0 190Z" fill="url(#fill)"/><path d="M0 150 C35 145 45 120 80 130 S130 155 160 112 S210 125 240 92 S285 115 320 90 S365 110 400 70 S455 100 485 62 S530 80 560 50 S615 65 645 28 S680 40 700 16" fill="none" stroke="#7767f5" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><div class="x-labels"><span>01 Jun</span><span>05 Jun</span><span>10 Jun</span><span>15 Jun</span><span>20 Jun</span><span>25 Jun</span><span>30 Jun</span></div></div></div></section>
+            <section class="panel source-panel"><div class="panel-head"><div><h3>Sales channels</h3><p>Where your orders come from</p></div><button class="dots">•••</button></div><div class="donut-wrap"><div class="donut"><div><strong>128</strong><small>Orders</small></div></div></div><div class="legend"><div><i class="dot purple-dot"></i><span>Online store</span><strong>64%</strong></div><div><i class="dot blue-dot"></i><span>Instagram</span><strong>24%</strong></div><div><i class="dot orange-dot"></i><span>Direct links</span><strong>12%</strong></div></div></section>
+          </div>
+
+          <section class="panel orders-panel"><div class="panel-head"><div><h3>Recent orders</h3><p>Keep track of your latest sales.</p></div><button class="text-btn" data-goto="Orders">View all orders →</button></div><div class="table-wrap"><table><thead><tr><th>ORDER</th><th>CUSTOMER</th><th>DATE</th><th>AMOUNT</th><th>STATUS</th><th></th></tr></thead><tbody>
+            <tr><td class="order-id">#NV-1048</td><td><span class="customer-cell"><i>AK</i>Ananya Kumar</span></td><td>Today, 10:42 AM</td><td>₹1,499</td><td><span class="status paid">Paid</span></td><td>•••</td></tr>
+            <tr><td class="order-id">#NV-1047</td><td><span class="customer-cell"><i class="av2">RS</i>Rahul Sharma</span></td><td>Today, 09:18 AM</td><td>₹799</td><td><span class="status pending">Pending</span></td><td>•••</td></tr>
+            <tr><td class="order-id">#NV-1046</td><td><span class="customer-cell"><i class="av3">PM</i>Priya Mehta</span></td><td>Yesterday</td><td>₹2,299</td><td><span class="status paid">Paid</span></td><td>•••</td></tr>
+            <tr><td class="order-id">#NV-1045</td><td><span class="customer-cell"><i class="av4">VK</i>Vikram Kumar</span></td><td>Yesterday</td><td>₹499</td><td><span class="status refunded">Refunded</span></td><td>•••</td></tr>
+          </tbody></table></div></section>
+        </div>
+
+        <div id="genericPage" class="generic-page hidden">
+          <section class="panel generic-panel"><div class="empty-icon">✦</div><h2 id="genericTitle">Orders</h2><p id="genericText">Manage your business from one simple workspace.</p><button class="primary-btn" id="genericAction">＋ Create new</button></section>
+        </div>
+        <div id="productsPage" class="products-page hidden">
+          <div class="product-toolbar">
+            <div><h2>Your products</h2><p>Add and manage the items you want to sell.</p></div>
+            <button class="primary-btn" id="productsAddBtn">＋ Add product</button>
+          </div>
+          <div class="product-summary" id="productSummary"></div>
+          <section class="panel product-list-panel">
+            <div class="product-list-head"><h3>Product catalogue</h3><input id="productSearch" type="search" placeholder="Search products..."></div>
+            <div class="table-wrap"><table><thead><tr><th>PRODUCT</th><th>TYPE</th><th>PRICE</th><th>STOCK</th><th>STATUS</th><th>ACTIONS</th></tr></thead><tbody id="productRows"></tbody></table></div>
+            <div class="product-empty hidden" id="productEmpty">No products found. Add your first product to get started.</div>
+          </section>
+        </div>
+        <div class="modal-backdrop hidden" id="productModal">
+          <form class="product-modal" id="productForm">
+            <div class="modal-heading"><div><h2 id="productModalTitle">Add product</h2><p>Enter the basic details for your listing.</p></div><button type="button" class="modal-close" id="closeProductModal">×</button></div>
+            <input type="hidden" id="editProductId">
+            <label>Product name<input id="productName" required maxlength="80" placeholder="e.g. Social media template pack"></label>
+            <div class="form-two-col">
+              <label>Product type<select id="productType"><option>Physical</option><option>Digital</option><option>Service</option></select></label>
+              <label>Price (₹)<input id="productPrice" type="number" min="1" step="1" required placeholder="499"></label>
+            </div>
+            <div class="form-two-col">
+              <label>Stock quantity<input id="productStock" type="number" min="0" step="1" value="10"></label>
+              <label>Availability<select id="productStatus"><option value="Active">Active</option><option value="Draft">Draft</option></select></label>
+            </div>
+            <label>Description<textarea id="productDescription" rows="3" maxlength="300" placeholder="Describe what customers will receive..."></textarea></label>
+            <div class="modal-actions"><button type="button" class="secondary-btn" id="cancelProduct">Cancel</button><button type="submit" class="primary-btn">Save product</button></div>
+          </form>
+        </div>
+        <footer><span>© 2026 Nuvio</span><span>Built for creators and small businesses <b>✦</b></span><span>Help · Privacy · Terms</span></footer>
+      </section>
+    </main>
+  </div>
+
+  <section class="auth-screen" id="authScreen">
+    <div class="auth-brand"><span class="brand-mark">N</span><span>nuvio</span></div>
+    <div class="auth-card">
+      <div class="auth-intro">
+        <div class="auth-kicker">YOUR BUSINESS, ONE WORKSPACE</div>
+        <h1 id="authHeading">Create your Nuvio account</h1>
+        <p id="authDescription">Start building your online business today.</p>
+      </div>
+      <form id="signupForm" class="auth-form">
+        <label>Full name<input id="signupName" type="text" placeholder="Your name" autocomplete="name" required></label>
+        <label>Email address<input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <label>Password<input id="signupPassword" type="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required></label>
+        <button class="primary-btn auth-submit" type="submit">Create account</button>
+        <p class="auth-switch">Already have an account? <button type="button" data-auth="login">Log in</button></p>
+      </form>
+      <form id="loginForm" class="auth-form hidden">
+        <label>Email address<input id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <label>Password<input id="loginPassword" type="password" placeholder="Your password" autocomplete="current-password" required></label>
+        <button class="primary-btn auth-submit" type="submit">Log in</button>
+        <div class="auth-links"><button type="button" data-auth="forgot">Forgot password?</button><span>New to Nuvio? <button type="button" data-auth="signup">Create account</button></span></div>
+      </form>
+      <form id="forgotForm" class="auth-form hidden">
+        <label>Email address<input id="forgotEmail" type="email" placeholder="you@example.com" autocomplete="email" required></label>
+        <button class="primary-btn auth-submit" type="submit">Send reset instructions</button>
+        <p class="auth-switch"><button type="button" data-auth="login">← Back to log in</button></p>
+      </form>
+      <p class="auth-demo-note">Prototype only: account data stays in this browser. This is not secure production authentication.</p>
+    </div>
+    <p class="auth-foot">© 2026 Nuvio · Built for creators and small businesses</p>
+  </section>
+
+  <section class="onboarding-screen hidden" id="onboardingScreen">
+    <div class="auth-brand"><span class="brand-mark">N</span><span>nuvio</span></div>
+    <div class="auth-card onboarding-card">
+      <div class="auth-kicker">LET'S SET UP YOUR WORKSPACE</div>
+      <h1>Make Nuvio yours.</h1>
+      <p class="onboarding-lead">Create your workspace and give your store a name. You can change these later.</p>
+      <form id="onboardingForm" class="auth-form">
+        <label>Workspace name<input id="workspaceName" type="text" placeholder="e.g. Creator Studio" required maxlength="40"></label>
+        <label>Store name<input id="storeName" type="text" placeholder="e.g. The Creator Store" required maxlength="40"></label>
+        <label>What are you planning to sell?
+          <select id="businessType" required>
+            <option value="">Choose one</option><option>Physical products</option><option>Digital products</option><option>Services</option><option>Courses and coaching</option><option>A mix of products</option>
+          </select>
+        </label>
+        <button class="primary-btn auth-submit" type="submit">Create my workspace →</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
